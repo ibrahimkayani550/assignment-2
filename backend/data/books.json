@@ -1,0 +1,86 @@
+[
+  {
+    "_id": "1",
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "description": "A story of the fabulously wealthy Jay Gatsby and his love for the beautiful Daisy Buchanan.",
+    "price": 12.99,
+    "category": "Fiction",
+    "publishedDate": "1925-04-10T00:00:00.000Z",
+    "inStock": true,
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "2",
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "description": "The story of young Scout Finch and her father Atticus in a racially divided Alabama town.",
+    "price": 14.99,
+    "category": "Fiction",
+    "publishedDate": "1960-07-11T00:00:00.000Z",
+    "inStock": true,
+    "createdAt": "2024-01-02T00:00:00.000Z",
+    "updatedAt": "2024-01-02T00:00:00.000Z"
+  },
+  {
+    "_id": "3",
+    "title": "1984",
+    "author": "George Orwell",
+    "description": "A dystopian novel about totalitarianism and surveillance society.",
+    "price": 11.99,
+    "category": "Fiction",
+    "publishedDate": "1949-06-08T00:00:00.000Z",
+    "inStock": false,
+    "createdAt": "2024-01-03T00:00:00.000Z",
+    "updatedAt": "2024-01-03T00:00:00.000Z"
+  },
+  {
+    "_id": "4",
+    "title": "The Art of War",
+    "author": "Sun Tzu",
+    "description": "Ancient Chinese text on military strategy and tactics.",
+    "price": 9.99,
+    "category": "Non-Fiction",
+    "publishedDate": "-0500-01-01T00:00:00.000Z",
+    "inStock": true,
+    "createdAt": "2024-01-04T00:00:00.000Z",
+    "updatedAt": "2024-01-04T00:00:00.000Z"
+  },
+  {
+    "_id": "5",
+    "title": "Sapiens: A Brief History of Humankind",
+    "author": "Yuval Noah Harari",
+    "description": "A groundbreaking narrative of humanity's creation and evolution.",
+    "price": 16.99,
+    "category": "Non-Fiction",
+    "publishedDate": "2011-01-01T00:00:00.000Z",
+    "inStock": true,
+    "createdAt": "2024-01-05T00:00:00.000Z",
+    "updatedAt": "2024-01-05T00:00:00.000Z"
+  },
+  {
+    "_id": "6",
+    "title": "fytdtyfytfd",
+    "author": "vfhgftyghfyh",
+    "description": "guyfygyguyj",
+    "price": "0.03",
+    "category": "Non-Fiction",
+    "publishedDate": "5555-05-05",
+    "inStock": true,
+    "createdAt": "2025-08-10T18:43:43.958Z",
+    "updatedAt": "2025-08-10T18:43:43.958Z"
+  },
+  {
+    "_id": "7",
+    "title": "hii",
+    "author": "hvjj",
+    "description": "fftgfgh",
+    "price": "0.03",
+    "category": "Fiction",
+    "publishedDate": "77777-07-07",
+    "inStock": true,
+    "createdAt": "2025-08-10T18:47:29.582Z",
+    "updatedAt": "2025-08-10T18:47:29.582Z"
+  }
+]
